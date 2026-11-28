@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0">
 <title>Geetika Sharma — AI Architect</title>
 <link rel="canonical" href="https://geetiks21-gif.github.io/">
-<meta name="description" content="Geetika Sharma — AI Architect. LangGraph, RAG, Microsoft Copilot Studio, Azure.">
+<meta name="description" content="Geetika Sharma — AI Architect. LangGraph, RAG, MCP, Microsoft Copilot Studio, Azure, AWS. Builder of ImageLevate.ai, Kartopus and SellerDesk.">
 <meta property="og:title" content="Geetika Sharma — AI Architect">
 <meta property="og:url" content="https://geetiks21-gif.github.io/">
 <meta property="og:image" content="https://geetiks21-gif.github.io/og-image.png">
@@ -312,6 +312,7 @@ footer p { font-size: 11px; color: var(--text3); font-family: 'DM Mono', monospa
 }
 
 @media (max-width: 420px) {
+  .nav-cta-k { display: none; }
   .hero-name { font-size: 34px; }
   .hero-stats { gap: 14px; }
   .stat-n { font-size: 22px; }
@@ -332,7 +333,7 @@ footer p { font-size: 11px; color: var(--text3); font-family: 'DM Mono', monospa
     <li><a href="#experience">Experience</a></li>
     <li><a href="#contact">Contact</a></li>
   </ul>
-  <a href="https://imagelevate.ai" target="_blank" class="nav-cta">ImageLevate.ai ↗</a>
+  <div class="nav-ctas" style="display:flex;gap:8px"><a href="https://www.kartopus.com/" target="_blank" class="nav-cta nav-cta-k" style="background:var(--accent2)">Kartopus ↗</a><a href="https://imagelevate.ai" target="_blank" class="nav-cta">ImageLevate.ai ↗</a></div>
 </nav>
 
 <!-- HERO -->
@@ -359,7 +360,7 @@ footer p { font-size: 11px; color: var(--text3); font-family: 'DM Mono', monospa
   <div class="about-grid">
     <div class="about-text">
       <p>I'm a <strong>Solution Architect and AI Architect</strong> with 11+ years of experience — 6 years designing enterprise-scale cloud solutions on Azure, 2.5 years building production-grade AI systems.</p>
-      <p>At <strong>BOLD</strong> I architected an AI Performance Investigation platform that autonomously triages <em>500+ incidents weekly</em> — reducing analysis time by 60%. I also independently built and launched <strong>ImageLevate.ai</strong> — a commercial AI SaaS product with real paying customers.</p>
+      <p>At <strong>BOLD</strong> I architected an AI Performance Investigation platform that autonomously triages <em>500+ incidents weekly</em> — reducing analysis time by 60%. Outside BOLD, I build and run my own products: <strong>ImageLevate.ai</strong> (AI product photography with paying customers), <strong>Kartopus</strong> (a multichannel marketplace hub with SEO and AI-search optimisation, aimed at US sellers) and <strong>SellerDesk</strong> (GST billing and inventory for small businesses).</p>
       <p>I design both the AI intelligence layer (LangGraph, RAG, guardrails) and the enterprise deployment layer (Copilot Studio, Power Platform, M365). That combination is rare.</p>
     </div>
     <div class="highlights">
@@ -441,6 +442,32 @@ footer p { font-size: 11px; color: var(--text3); font-family: 'DM Mono', monospa
             <span style="font-size:10px;color:rgba(255,255,255,0.3);font-family:DM Mono,monospace">④ Config</span>
             <span style="font-size:10px;color:rgba(255,255,255,0.3);font-family:DM Mono,monospace">⑤ Markets</span>
           </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Kartopus -->
+    <div class="card card-wide" style="background:var(--dark);border-color:rgba(0,212,170,0.2)">
+      <div class="mcp-inner">
+        <div>
+          <div class="tags"><span class="tag tag-r">🚀 Live SaaS</span><span class="tag tag-g">SEO</span><span class="tag tag-g">AEO / AI Search</span><span class="tag tag-p">Multichannel</span></div>
+          <h3 class="card-title" style="color:#fff;font-size:22px">Kartopus — Marketplace Hub</h3>
+          <p class="card-desc" style="color:rgba(255,255,255,0.6)">Seller operations platform for running brands, marketplace channels, listings, orders, inventory, returns and reporting from one dashboard. Built to help sellers rank in classic search <em>and</em> AI answer engines with SEO and AEO-optimised listings. Next up: an AI seller agent that diagnoses seller issues and takes actions on their behalf.</p>
+          <a href="https://www.kartopus.com/" target="_blank" class="card-link" style="display:block;margin-top:14px;color:var(--accent2)">🌐 kartopus.com ↗</a>
+        </div>
+        <div>
+          <div style="font-family:'DM Mono',monospace;font-size:10px;color:var(--text3);margin-bottom:10px">ONE DASHBOARD FOR</div>
+          <div class="mcp-grid">
+            <div class="mcp-box">Brands</div>
+            <div class="mcp-box">Channels</div>
+            <div class="mcp-box">Listings</div>
+            <div class="mcp-box">Orders</div>
+            <div class="mcp-box">Inventory</div>
+            <div class="mcp-box">Returns</div>
+            <div class="mcp-box">Reporting</div>
+            <div class="mcp-box dim">AI Seller Agent</div>
+          </div>
+          <div class="mcp-status"><div class="mcp-dot"></div>Live · AI agent in progress</div>
         </div>
       </div>
     </div>
@@ -527,7 +554,7 @@ footer p { font-size: 11px; color: var(--text3); font-family: 'DM Mono', monospa
         <div>
           <div class="tags"><span class="tag tag-r">In Progress</span><span class="tag tag-p">MCP</span><span class="tag tag-g">Azure</span></div>
           <h3 class="card-title" style="color:#fff">AI Performance Investigation Platform</h3>
-          <p class="card-desc" style="color:rgba(255,255,255,0.55)">AI-powered platform using Model Context Protocol (MCP) to fetch real-time signals from Azure Monitor, SQL, Solr, Seq, Redis, and Blob Storage. Autonomous performance analysis during load testing.</p>
+          <p class="card-desc" style="color:rgba(255,255,255,0.55)">AI-powered platform using Model Context Protocol (MCP) to fetch real-time signals from Azure Monitor, New Relic, SQL, Solr, Seq, Redis, Blob Storage and Bitbucket. Autonomous performance analysis during load testing.</p>
           <span class="card-link" style="color:var(--accent)">⚡ MCP · Azure Monitor · SQL · Redis · Blob</span>
         </div>
         <div>
@@ -539,9 +566,92 @@ footer p { font-size: 11px; color: var(--text3); font-family: 'DM Mono', monospa
             <div class="mcp-box">Redis</div>
             <div class="mcp-box dim">Blob Storage</div>
             <div class="mcp-box dim">Seq Logs</div>
+            <div class="mcp-box dim">New Relic</div>
+            <div class="mcp-box dim">Bitbucket</div>
           </div>
           <div class="mcp-status"><div class="mcp-dot"></div>Currently designing</div>
         </div>
+      </div>
+    </div>
+
+    <!-- JMX AI Agent -->
+    <div class="card">
+      <div class="card-visual">
+        <div class="terminal">
+          <div class="t-bar"><div class="t-dot" style="background:#ff5f57"></div><div class="t-dot" style="background:#ffbd2e"></div><div class="t-dot" style="background:#28c840"></div></div>
+          <div class="t-body">
+            <div><span class="tc">$</span> <span style="color:#fff">jmx-agent "checkout flow, 200 users"</span></div>
+            <div class="tb">Parsing JMeter test plan...</div>
+            <div class="tc">✓ Thread groups & samplers mapped</div>
+            <div class="tb">LLM drafting changes...</div>
+            <div class="ta">→ plan.jmx ready</div>
+          </div>
+        </div>
+      </div>
+      <div class="card-body">
+        <div class="tags"><span class="tag tag-r">New</span><span class="tag tag-g">AI Agent</span><span class="tag tag-p">JMeter</span></div>
+        <h3 class="card-title">JMX AI Agent</h3>
+        <p class="card-desc">AI agent for JMeter performance testing — reads and works with .jmx test plans so load-test scripting goes from hours of manual XML editing to a natural-language request.</p>
+        <span class="card-link">⚙️ LLM Agent · JMeter · JMX</span>
+      </div>
+    </div>
+
+    <!-- ClickHouse + JMeter tracing -->
+    <div class="card">
+      <div class="card-visual">
+        <div class="flow-wrap">
+          <div class="fn ac"><span class="fn-d"></span>JMeter Load Test</div>
+          <div class="fa">↓</div>
+          <div class="fn"><span class="fn-d"></span>Trace Capture (automated)</div>
+          <div class="fa">↓</div>
+          <div class="fn ac"><span class="fn-d"></span>ClickHouse</div>
+          <div class="fa">↓</div>
+          <div class="fn ok"><span class="fn-d"></span>Fast Observability Queries ✓</div>
+        </div>
+      </div>
+      <div class="card-body">
+        <div class="tags"><span class="tag tag-r">New</span><span class="tag tag-g">ClickHouse</span><span class="tag tag-p">Observability</span></div>
+        <h3 class="card-title">ClickHouse Observability + JMeter Trace Automation</h3>
+        <p class="card-desc">Automates trace collection from JMeter runs and lands it in ClickHouse, so high-volume performance data can be queried in seconds during and after load tests.</p>
+        <span class="card-link">📈 ClickHouse · JMeter · Tracing</span>
+      </div>
+    </div>
+
+    <!-- SellerDesk -->
+    <div class="card">
+      <div class="card-visual">
+        <div class="arch-wrap">
+          <div class="arch-box ap">Shop Owner</div>
+          <div class="arch-arr">↓</div>
+          <div class="arch-box ag">SellerDesk</div>
+          <div class="arch-arr">↓</div>
+          <div class="arch-box">GST Bills · Inventory Tracking</div>
+        </div>
+      </div>
+      <div class="card-body">
+        <div class="tags"><span class="tag tag-r">Live · In Daily Use</span><span class="tag tag-g">Vibe Coding</span><span class="tag tag-p">Copilot</span></div>
+        <h3 class="card-title">SellerDesk</h3>
+        <p class="card-desc">GST billing and inventory tracking for a real family business. Built in 3 days with AI-assisted "vibe coding" using Microsoft Copilot, and used every day by the business.</p>
+        <a href="https://sellerdesk.tech" target="_blank" class="card-link" style="color:var(--accent)">🌐 sellerdesk.tech ↗</a>
+      </div>
+    </div>
+
+    <!-- AWS -->
+    <div class="card">
+      <div class="card-visual">
+        <div class="arch-wrap">
+          <div class="arch-box ap">HTTPS · SSL</div>
+          <div class="arch-arr">↓</div>
+          <div class="arch-box ag">Containers · Task Definitions</div>
+          <div class="arch-arr">↓</div>
+          <div class="arch-box">EC2 · Secrets Manager</div>
+        </div>
+      </div>
+      <div class="card-body">
+        <div class="tags"><span class="tag tag-r">Cloud</span><span class="tag tag-g">AWS</span><span class="tag tag-p">Containers</span></div>
+        <h3 class="card-title">AWS Cloud Deployment</h3>
+        <p class="card-desc">Extending my Azure background to AWS: containerised services with task definitions, EC2 hosting, secrets kept in Secrets Manager rather than code, and SSL-secured endpoints.</p>
+        <span class="card-link">☁️ EC2 · Containers · Secrets Manager · SSL</span>
       </div>
     </div>
 
@@ -554,12 +664,15 @@ footer p { font-size: 11px; color: var(--text3); font-family: 'DM Mono', monospa
   <h2 class="section-title">Technical Expertise</h2>
   <p class="section-sub">Built and shipped across the full AI engineering stack.</p>
   <div class="skill-grid">
-    <div class="sg"><div class="sg-head"><div class="sg-icon">🧠</div><div><div class="sg-title">Agentic AI</div><div class="sg-sub">Core expertise</div></div></div><div class="skill-tags"><span class="stag">LangGraph</span><span class="stag">LangChain</span><span class="stag">RAG</span><span class="stag">Prompt Engineering</span><span class="stag">Guardrails</span><span class="stag">Multi-Agent</span></div></div>
+    <div class="sg"><div class="sg-head"><div class="sg-icon">🧠</div><div><div class="sg-title">Agentic AI</div><div class="sg-sub">Core expertise</div></div></div><div class="skill-tags"><span class="stag">LangGraph</span><span class="stag">LangChain</span><span class="stag">RAG</span><span class="stag">Prompt Engineering</span><span class="stag">Guardrails</span><span class="stag">Multi-Agent</span><span class="stag">CrewAI</span><span class="stag">AI Agents</span></div></div>
     <div class="sg"><div class="sg-head"><div class="sg-icon">🔍</div><div><div class="sg-title">LLMs & Retrieval</div><div class="sg-sub">Models & vectors</div></div></div><div class="skill-tags"><span class="stag">Azure OpenAI</span><span class="stag">Claude APIs</span><span class="stag">Groq API</span><span class="stag">Ollama</span><span class="stag">ChromaDB</span><span class="stag">Sentence Transformers</span></div></div>
     <div class="sg"><div class="sg-head"><div class="sg-icon">🏢</div><div><div class="sg-title">Enterprise AI</div><div class="sg-sub">Microsoft ecosystem</div></div></div><div class="skill-tags"><span class="stag">Copilot Studio</span><span class="stag">Power Platform</span><span class="stag">Power Automate</span><span class="stag">Teams Bot</span><span class="stag">M365 SSO</span><span class="stag">MCP</span></div></div>
     <div class="sg"><div class="sg-head"><div class="sg-icon">⚡</div><div><div class="sg-title">Backend & APIs</div><div class="sg-sub">Production systems</div></div></div><div class="skill-tags"><span class="stag">FastAPI</span><span class="stag">Python</span><span class="stag">REST APIs</span><span class="stag">OpenAPI</span><span class="stag">Pydantic</span><span class="stag">ETL Pipelines</span></div></div>
-    <div class="sg"><div class="sg-head"><div class="sg-icon">☁️</div><div><div class="sg-title">Cloud & Infra</div><div class="sg-sub">Azure native</div></div></div><div class="skill-tags"><span class="stag">Azure</span><span class="stag">Azure OpenAI</span><span class="stag">Azure Monitor</span><span class="stag">Terraform</span><span class="stag">CI/CD</span><span class="stag">Blob Storage</span></div></div>
-    <div class="sg"><div class="sg-head"><div class="sg-icon">📊</div><div><div class="sg-title">AI Operations</div><div class="sg-sub">Quality & observability</div></div></div><div class="skill-tags"><span class="stag">AI Observability</span><span class="stag">RAGAS</span><span class="stag">Hallucination Reduction</span><span class="stag">Audit Logging</span><span class="stag">Rate Limiting</span></div></div>
+    <div class="sg"><div class="sg-head"><div class="sg-icon">☁️</div><div><div class="sg-title">Cloud & Infra</div><div class="sg-sub">Azure · AWS</div></div></div><div class="skill-tags"><span class="stag">Azure</span><span class="stag">Azure OpenAI</span><span class="stag">Azure Monitor</span><span class="stag">Terraform</span><span class="stag">CI/CD</span><span class="stag">Blob Storage</span><span class="stag">AWS EC2</span><span class="stag">Containers</span><span class="stag">AWS Secrets Manager</span><span class="stag">SSL/TLS</span></div></div>
+    <div class="sg"><div class="sg-head"><div class="sg-icon">📊</div><div><div class="sg-title">AI Operations</div><div class="sg-sub">Quality & observability</div></div></div><div class="skill-tags"><span class="stag">AI Observability</span><span class="stag">RAGAS</span><span class="stag">Hallucination Reduction</span><span class="stag">Audit Logging</span><span class="stag">Rate Limiting</span><span class="stag">LangSmith</span><span class="stag">MLflow</span></div></div>
+    <div class="sg"><div class="sg-head"><div class="sg-icon">🛒</div><div><div class="sg-title">E-commerce & AI Search</div><div class="sg-sub">Kartopus · ImageLevate</div></div></div><div class="skill-tags"><span class="stag">SEO</span><span class="stag">AEO / AI Search Optimisation</span><span class="stag">Listing Optimisation</span><span class="stag">Multichannel Marketplaces</span><span class="stag">Inventory & Order Mgmt</span><span class="stag">Returns & Reporting</span><span class="stag">SaaS Product Building</span><span class="stag">Vercel</span></div></div>
+    <div class="sg"><div class="sg-head"><div class="sg-icon">🚦</div><div><div class="sg-title">Performance & Observability</div><div class="sg-sub">Load testing at scale</div></div></div><div class="skill-tags"><span class="stag">JMeter</span><span class="stag">JMX Automation</span><span class="stag">ClickHouse</span><span class="stag">Distributed Tracing</span><span class="stag">New Relic</span><span class="stag">Seq</span><span class="stag">Performance Engineering</span></div></div>
+    <div class="sg"><div class="sg-head"><div class="sg-icon">✨</div><div><div class="sg-title">AI-Assisted Development</div><div class="sg-sub">Ship fast</div></div></div><div class="skill-tags"><span class="stag">Vibe Coding</span><span class="stag">Cursor</span><span class="stag">Claude Code</span><span class="stag">Microsoft Copilot</span><span class="stag">Rapid Prototyping</span><span class="stag">n8n</span></div></div>
   </div>
 </section>
 
